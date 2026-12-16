@@ -1,5 +1,7 @@
 # Miniatura CPM · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Live player model preview in the Minecraft HUD.
 
 Exibe a miniatura do personagem e do modelo CPM no canto da tela.
